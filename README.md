@@ -6,6 +6,8 @@ It runs in the background from boot, learns each network the first time you conn
 Think `arpwatch`, but built for a laptop that moves between networks, with active confirmation
 to cut false alarms and optional automatic protection.
 
+**[Watch the 40-second demo (arcount.mp4)](arcount.mp4)**
+
 - Python 3.11+, **standard library only**: nothing to `pip install`.
 - Per-network memory: your home Wi-Fi, an office LAN and a café are tracked separately.
 - Confirms suspicious findings with live ARP probes before calling them an attack.
